@@ -1,0 +1,13 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+yew = { version = "0.21.0", features = ["csr"] }
+uranium = { path = ".." }
+gloo-net = "0.6.0"
+yewdux = "0.11.0"
+web-sys = "0.3.81"
+wasm-bindgen-futures = "0.4.54"
+wasm-bindgen = "0.2.104"
